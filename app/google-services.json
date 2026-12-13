@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1069608461206",
+    "project_id": "movietheatermanagementsystem",
+    "storage_bucket": "movietheatermanagementsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069608461206:android:d5d4e9f6abb3bd149533b7",
+        "android_client_info": {
+          "package_name": "com.example.finalexam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk6ncO__h29-2YULkK52jIXKpTZDL8Tcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069608461206:android:1b857e1cf4544d4c9533b7",
+        "android_client_info": {
+          "package_name": "com.example.movietheatermanagementsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk6ncO__h29-2YULkK52jIXKpTZDL8Tcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

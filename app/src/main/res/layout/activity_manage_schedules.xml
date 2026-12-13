@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Schedules"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Movie"
+                android:textColor="#25213D"
+                android:textStyle="bold"/>
+
+            <Spinner
+                android:id="@+id/spnMovie"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"/>
+
+            <EditText
+                android:id="@+id/edtDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Select Date"
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+                android:layout_marginTop="10dp"/>
+
+            <EditText
+                android:id="@+id/edtTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Select Time"
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+                android:layout_marginTop="10dp"/>
+
+            <EditText
+                android:id="@+id/edtStudio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Studio (e.g. 1)"
+                android:inputType="text"
+                android:layout_marginTop="10dp"/>
+
+            <EditText
+                android:id="@+id/edtSchedulePrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ticket Price (e.g. 50000)"
+                android:inputType="numberDecimal"
+                android:layout_marginTop="10dp"/>
+
+            <Button
+                android:id="@+id/btnAddSchedule"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Schedule"
+                android:layout_marginTop="14dp"/>
+
+            <Button
+                android:id="@+id/btnUpdateSchedule"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update Schedule"/>
+
+            <Button
+                android:id="@+id/btnDeleteSchedule"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Delete Schedule"/>
+
+            <Button
+                android:id="@+id/btnClearSchedule"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Clear Form"/>
+
+            <Button
+                android:id="@+id/btnBackDashboard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="← Back to Dashboard"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#713B70"
+                android:layout_marginBottom="16dp"/>
+
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Schedule List"
+            android:textColor="#FFFFFF"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:id="@+id/scheduleListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+</ScrollView>

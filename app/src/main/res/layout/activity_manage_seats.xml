@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Seats"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Schedule"
+                android:textColor="#25213D"
+                android:textStyle="bold"/>
+
+            <Spinner
+                android:id="@+id/spnSchedule"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+            <Button
+                android:id="@+id/btnGenerateSeats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Generate 56 Seats"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#713B70"
+                android:layout_marginTop="10dp"/>
+
+            <EditText
+                android:id="@+id/edtSeatNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Seat Number (e.g. A1)"
+                android:inputType="textCapCharacters"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Seat Status"
+                android:textColor="#25213D"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <Spinner
+                android:id="@+id/spnSeatStatus"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+
+            <Button
+                android:id="@+id/btnAddSeat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Seat"
+                android:layout_marginTop="14dp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#713B70"/>
+
+            <Button
+                android:id="@+id/btnUpdateSeat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update Seat"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#713B70"/>
+
+            <Button
+                android:id="@+id/btnDeleteSeat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Delete Seat"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#713B70"/>
+
+            <Button
+                android:id="@+id/btnClearSeat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Clear Form"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#713B70"/>
+
+            <Button
+                android:id="@+id/btnBackDashboard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="← Back to Dashboard"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#713B70"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="16dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seat List"
+            android:textColor="#FFFFFF"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:id="@+id/seatListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+</ScrollView>

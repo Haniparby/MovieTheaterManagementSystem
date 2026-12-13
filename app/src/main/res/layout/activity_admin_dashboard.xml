@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MOVIE THEATER SYSTEM"
+            android:textColor="#8B0000"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADMIN DASHBOARD"
+            android:textColor="#202020"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"/>
+
+        <TextView
+            android:id="@+id/txtAdminEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="admin@email.com"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Management Menu"
+            android:textColor="#555555"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="32dp"/>
+
+        <Button
+            android:id="@+id/btnManageMovies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Movies"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnManageSchedules"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Schedules"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnManageSeats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Seats"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnManageWatchers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Watchers"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:layout_marginTop="40dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
